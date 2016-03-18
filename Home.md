@@ -51,6 +51,21 @@ Dette er de mulige feilkodene:<br>
 ## Login.php
 
 ## Bekreftbruker.php
+### Inkluderte Filer
+* includes/db_connect.php
+* includes/functions.php
+* index.php
+
+### Mål
+Ta imot en link som bruker fikk tilsendt på epost for å aktivere brukerkonto. 
+
+### Teknisk Beskrivelse
+PHP skriptet sjekker først om $_GET epost og nøkkel er tom. Hvis dette er tilfelle blir hendelsen avbrutt.
+Skulle skriptet finne noe informasjon fra $_GET, blir neste steg å verifisere dataene. Eposten og nøkkelen blir først oversatt via mysqli_real_escape_string. 
+
+Vi kjører dataene gjennom en query og sjekker om vi fikk noe resultat. Får vi èn rad som svar er alt i orden og vi kan fortsette. Vi kjører to queries til. En for å oppdatere brukeren med bruker_aktiv 1 i tabellen "bruker", og en til for å slette brukeren i tabellen "bekreft". 
+
+Går disse spørringene gjennom uten problemer blir ett vindu med en bekreftelse vist. Den vises med bruk av jQuery's funksjon show(). Skulle det oppstå en feil, blir bruker bedt om å prøve igjen, eller kontakte administrator.
 
 ## Includes > Header.php
 
