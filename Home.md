@@ -19,9 +19,12 @@ Litt om applikasjonen
 * ***js/chatbox.js*** Text<br>
 * ***js/validate.js*** Text<br>
 
-## Header.php
-
 ## Chatbox.php
+### Inkluderte Filer
+
+### Mål
+
+### Teknisk Beskrivelse
 
 ## Registrer.php
 ### Inkluderte filer
