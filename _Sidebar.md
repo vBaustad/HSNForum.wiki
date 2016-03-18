@@ -1,4 +1,4 @@
-# Innholdsfortegnelse
+# Index
 
 * [Forum for HSN studenter](#forum-for-hsn-studenter) <br>
 * [Struktur](#struktur) <br>
