@@ -9,4 +9,4 @@
 * * [Mål](#m%C3%A5l) <br>
 * * [Teknisk Beskrivelse](#Bekreftbrukerphp) <br>
 * * [Includes > Header.php](#teknisk-beskrivelse) <br><br>
-* [Login.php](#Loginphp) <br>
+* [Login.php](#loginphp) <br>
