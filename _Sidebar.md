@@ -1,6 +1,6 @@
-# Innholdsfortegnelse
+## Innholdsfortegnelse
 
-<#link1>
-<#link2>
-<#link3>
-<#link4>
+<#link1> <br>
+<#link2> <br>
+<#link3> <br>
+<#link4> <br>
