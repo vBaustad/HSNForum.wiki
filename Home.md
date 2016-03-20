@@ -19,6 +19,9 @@ Litt om applikasjonen
 * ***js/chatbox.js*** Text<br>
 * ***js/validate.js*** Text<br>
 
+### Font Awesome
+Litt om dette og hva den gjør...
+
 ## Chatbox.php
 ### Inkluderte Filer
 
