@@ -50,9 +50,8 @@ Skulle en feil oppstå etter bruker har sendt inn informasjon og valideringen er
 Dette er de mulige feilkodene:<br>
 ``````````````````    -- Feilkoder --``````````````````<br>
 ``````````````````    1: Eposten ble ikke sendt - Mest sansynlig feil på klient side.``````````````````<br>
-``````````````````    2: Informasjon ble ikke sendt ordentlig til funksjonen send_email``````````````````<br>
-``````````````````    3: Klarte ikke legge til bruker i tabellen "bekreft"``````````````````<br>
-``````````````````    4: Klarte ikke legge til bruker i tabellen "bruker"``````````````````<br>
+``````````````````    2: Klarte ikke legge til bruker i tabellen "bekreft"``````````````````<br>
+``````````````````    3: Klarte ikke legge til bruker i tabellen "bruker"``````````````````<br>
 
 ## Login.php
 
